@@ -30,11 +30,20 @@ def pattern_6(n: int) -> None:
             print(j,end="")
         print()
 def pattern_7(n: int) -> None:
-    for i in range(n):
-        for j in range(n - i + 1):
+  for i in range(n):
+    for j in range(n - i - 1):
+      print(" ", end="")
+    for j in range(2 * i + 1):
+      print("*", end="")
+    print()
+def pattern_8(n: int) -> None:
+    for i in range(n,0,-1):
+        for j in range(n-i):
             print(" ",end="")
-        for j in range(2 * i + 1):
+        for j in range(2 * i - 1):
             print("*",end="")
-        for j in range(n - i + 1):
-            print(" ",end="")
         print()
+def pattern_9(n: int,func1,func2):
+    func1(n)
+    func2(n)
+pattern_9(5,pattern_7,pattern_8)

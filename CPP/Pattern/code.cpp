@@ -79,7 +79,11 @@ void pattern_7(int n){
     cout << endl;
 }
 }
-
+void pattern_8(int n){
+    for(int i = 0; i < n ; i++){
+        
+    }
+}
 int main() {
     int t;
     cin >> t;
@@ -92,8 +96,8 @@ int main() {
         // pattern_4(n);
         // pattern_5(n);
         // pattern_6(n);
-        // pattern_7(n);
-        selection_sort();
+        pattern_7(n);
+        // selection_sort();
     }
     return 0;
 }
