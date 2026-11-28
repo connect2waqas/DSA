@@ -46,4 +46,15 @@ def pattern_8(n: int) -> None:
 def pattern_9(n: int,func1,func2):
     func1(n)
     func2(n)
-pattern_9(5,pattern_7,pattern_8)
+# pattern_9(5,pattern_7,pattern_8)
+
+def pattern_10(n:int) -> None:
+    for i in range(n * 2 - 1):
+        if i >= n:
+            for j in range(n * 2 - i - 1):
+                print("*",end="")
+        else:
+            for j in range(i):
+                print("*",end="")
+        print()
+pattern_10(5)
