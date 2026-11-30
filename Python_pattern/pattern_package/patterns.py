@@ -66,6 +66,30 @@ def pattern_11(n: int) -> None:
         else:
             start = 0
         for j in range(i+1):
-            print(start,end="")
+            print(start,end=" ")
             start = 1 - start
+        print()
 # pattern_11(5)
+
+def pattern_12(n: int) -> None:
+    space = 2 * (n - 1)
+    for i in range(n):
+        for j in range(1,i+1):
+            print(j,end="")
+        for j in range(space):
+            print(" ",end="")
+        for j in range(i,0,-1):
+            print(j,end="")
+        print()
+        space -=2
+pattern_12(5)
+
+def pattern_13(n):
+    num = 1
+    for i in range(n+1):
+        for j in range(i):
+            print(num,end=" ")
+            num = num +1
+        print()
+pattern_13(5)
+ 
