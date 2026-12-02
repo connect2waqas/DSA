@@ -84,12 +84,33 @@ def pattern_12(n: int) -> None:
         space -=2
 pattern_12(5)
 
-def pattern_13(n):
+def pattern_13(n: int) -> None:
     num = 1
     for i in range(n+1):
         for j in range(i):
             print(num,end=" ")
-            num = num +1
+            num +=1
         print()
-pattern_13(5)
- 
+# pattern_13(5)
+
+def pattern_14(n:int) -> None:
+    for i in range(n+1):
+        for j in range(i):
+            print(chr(ord("A")+j),end="")
+        print()
+# pattern_14(5)
+
+def pattern_15(n : int) -> None:
+    for i in range(n):
+        for j in range(n-i):
+            print(chr(ord("A")+j),end="")
+        print()
+pattern_15(5)
+
+def pattern_16(n: int) -> None:
+    for i in range(n + 1):
+        ch = ord("A") + i-1
+        for j in range(i):
+            print(chr(ch),end=" ")
+        print()
+pattern_16(5)
