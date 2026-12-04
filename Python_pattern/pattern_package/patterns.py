@@ -141,3 +141,20 @@ def pattern_18(n:int) -> None:
             print(chr(ch),end=" ")
         print()
 pattern_18(5)
+
+def pattern_19(n:int) ->None:
+    initial_spaces = 0
+    for i in range(n):
+        stars = "*" * (n - i)
+        print(stars, end="")
+        print(" " * initial_spaces, end="")
+        print(stars)
+        initial_spaces += 2
+    initial_spaces = 2 * (n - 1)
+    for i in range(n):
+        stars = "*" * (i + 1)
+        print(stars, end="")
+        print(" " * initial_spaces, end="")
+        print(stars)
+        initial_spaces -= 2
+pattern_19(5)
