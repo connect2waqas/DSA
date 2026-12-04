@@ -82,7 +82,7 @@ def pattern_12(n: int) -> None:
             print(j,end="")
         print()
         space -=2
-pattern_12(5)
+
 
 def pattern_13(n: int) -> None:
     num = 1
@@ -140,7 +140,7 @@ def pattern_18(n:int) -> None:
         for ch in reversed(range(end_ch,end_ch - i - 1,-1)):
             print(chr(ch),end=" ")
         print()
-pattern_18(5)
+
 
 def pattern_19(n:int) ->None:
     initial_spaces = 0
@@ -157,4 +157,8 @@ def pattern_19(n:int) ->None:
         print(" " * initial_spaces, end="")
         print(stars)
         initial_spaces -= 2
-pattern_19(5)
+
+if __name__ == "__main__":
+    pattern_12(5)
+    pattern_18(5)
+    pattern_19(5)

@@ -6,6 +6,18 @@ from .patterns import (
     pattern_5,
     pattern_6,
     pattern_7,
+    pattern_8,
+    pattern_9,
+    pattern_10,
+    pattern_11,
+    pattern_12,
+    pattern_13,
+    pattern_14,
+    pattern_15,
+    pattern_16,
+    pattern_17,
+    pattern_18,
+    pattern_19,
 )
 
 __version__ = "0.1.0"
