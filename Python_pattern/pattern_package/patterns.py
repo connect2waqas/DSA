@@ -103,9 +103,9 @@ def pattern_14(n:int) -> None:
 def pattern_15(n : int) -> None:
     for i in range(n):
         for j in range(n-i):
-            print(chr(ord("A")+j),end="")
+            print(chr(ord("A")+j),end=" ")
         print()
-pattern_15(5)
+# pattern_15(5)
 
 def pattern_16(n: int) -> None:
     for i in range(n + 1):
@@ -113,4 +113,31 @@ def pattern_16(n: int) -> None:
         for j in range(i):
             print(chr(ch),end=" ")
         print()
-pattern_16(5)
+# pattern_16(5)
+
+def pattern_17(n:int) -> None:
+    for i in range(n):
+        # Add leading spaces to center the row.
+        for j in range(n-i-1):
+            print(" ", end="")
+        # Print letters up to the middle, then back down.
+        ch = ord("A")
+        midpoint = i
+        for j in range(2 * i + 1):
+            print(chr(ch), end="")
+            if j < midpoint:
+                ch +=1
+            else:
+                ch -=1
+        # Finish the row without adding extra blank lines.
+        print()
+# pattern_17(5)
+
+def pattern_18(n:int) -> None:
+    end_ch = ord("A") + n - 1
+    print(end_ch)
+    for i in range(n):
+        for ch in reversed(range(end_ch,end_ch - i - 1,-1)):
+            print(chr(ch),end=" ")
+        print()
+pattern_18(5)
