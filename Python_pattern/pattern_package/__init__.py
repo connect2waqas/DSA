@@ -18,6 +18,7 @@ from .patterns import (
     pattern_17,
     pattern_18,
     pattern_19,
+    pattern_20,
 )
 
 __version__ = "0.1.0"
