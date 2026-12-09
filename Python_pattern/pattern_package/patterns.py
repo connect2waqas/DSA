@@ -162,10 +162,19 @@ def pattern_20(n:int) -> None:
         stars = i + 1 if i < n else 2 * n - i - 1
         spaces = 2 * (n - stars)
         print("*" * stars + " " * spaces + "*" * stars)
-
+def pattern_21(n: int) -> None:
+    for i in range(n):
+        for j in range(n):
+            if i == 0 or j == 0 or i == n-1 or j == n-1:
+                print("*",end="")
+            else:
+                print(" ",end="")
+        print()
 
 if __name__ == "__main__":
     pattern_12(5)
     pattern_18(5)
     pattern_19(5)
     pattern_20(5)
+    pattern_21(4)
+    
