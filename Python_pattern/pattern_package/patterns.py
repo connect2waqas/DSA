@@ -177,4 +177,3 @@ if __name__ == "__main__":
     pattern_19(5)
     pattern_20(5)
     pattern_21(4)
-    
