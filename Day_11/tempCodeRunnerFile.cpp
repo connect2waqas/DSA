@@ -1,2 +1,0 @@
-);
-    cout << data.front();
